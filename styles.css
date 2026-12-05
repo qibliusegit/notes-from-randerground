@@ -1,0 +1,21 @@
+body {
+    background-color: #664f8c
+}
+
+.hometext {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    color: white;
+}
+
+.cursed {
+    font-family: "Papyrus", fantasy;
+    color: white
+}
+
+a:link {
+    color: #99ccff
+}
+
+a:visited {
+    color: #ffaacc
+}
