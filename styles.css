@@ -1,5 +1,7 @@
 body {
-    background-color: #664f8c
+    background-color: #664f8c;
+    cursor: url('cursors/Normal.cur'), auto;
+
 }
 
 .hometext {
@@ -9,13 +11,17 @@ body {
 
 .cursed {
     font-family: "Papyrus", fantasy;
-    color: white
+    color: white;
 }
 
 a:link {
-    color: #99ccff
+    color: #99ccff;
 }
 
 a:visited {
-    color: #ffaacc
+    color: #ffaacc;
+}
+
+a:hover {
+    cursor: url('cursors/Help.cur'), auto;
 }
