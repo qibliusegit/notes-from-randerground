@@ -4,14 +4,39 @@ body {
 
 }
 
-.hometext {
+.headertext {
     font-family: "Comic Sans MS", "Comic Sans", cursive;
     color: white;
 }
 
 .cursed {
     font-family: "Papyrus", fantasy;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
     color: white;
+}
+
+.cursedheaders {
+    font-family: "Papyrus", fantasy;
+    color: white;
+}
+
+.maincontent {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+
+}
+
+footer {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    background-color: #ff7722;
+    color: #0077dd;
+    text-align: center;
+
 }
 
 a:link {
