@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Permanent+Marker&display=swap');
 
 body {
     background-color: #664f8c;
@@ -7,12 +7,12 @@ body {
 }
 
 .headertext {
-    font-family: "Comic Relief", cursive;
+    font-family: "Comic Relief";
     color: white;
 }
 
 .cursed {
-    font-family: "Papyrus", fantasy;
+    font-family: "Permanent Marker";
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -20,7 +20,7 @@ body {
 }
 
 .cursedheaders {
-    font-family: "Papyrus", fantasy;
+    font-family: "Permanent Marker";
     color: white;
 }
 
