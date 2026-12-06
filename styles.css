@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+
 body {
     background-color: #664f8c;
     cursor: url('cursors/Normal.cur'), auto;
@@ -5,7 +7,7 @@ body {
 }
 
 .headertext {
-    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    font-family: "Comic Relief", cursive;
     color: white;
 }
 
@@ -23,7 +25,7 @@ body {
 }
 
 .maincontent {
-    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    font-family: "Comic Relief", cursive;
     min-height: 70vh;
     display: flex;
     flex-direction: column;
@@ -32,7 +34,7 @@ body {
 }
 
 .shortcuts {
-    font-family: "Comic Sans MS", "Comic Sans";
+    font-family: "Comic Relief", cursive;
 }
 
 .img {
@@ -42,7 +44,7 @@ body {
 }
 
 footer {
-    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    font-family: "Comic Relief", cursive;
     background-color: #ff7722;
     color: #0077dd;
     text-align: center;

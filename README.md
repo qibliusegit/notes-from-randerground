@@ -23,3 +23,4 @@ My website features:
 
 ## Future Plans ##
 I'm already working on my first journal entry, and I'll update the page when I'm done with it. My goal is to write something monthly (though this could change based on how interesting my life is or how much I want to write).
+
