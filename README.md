@@ -13,7 +13,7 @@ This is a website I made to serve as a journal! It's entirely made in HTML and C
 
 ## Fun Stuff ##
 My website features:
-- Custom cursors for each page (sourced from (here)[https://colorfulstage.com/media/download/])
+- Custom cursors for each page (sourced from [here](https://colorfulstage.com/media/download/))
 - Hatsune Miku: Colorful Stage themed coloring for the text and background
 - Comic Sans (if you really don't like it, there's always the alternative homepage!)
 - Hotkeys to go to the homepage, my most recent post, and the Spotify page for my current favorite song
