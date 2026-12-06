@@ -1,4 +1,4 @@
-# Notes from Ra(nderground)
+# notes from ra(nderground)
 
 tl;dr journal website
 
