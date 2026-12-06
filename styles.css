@@ -11,7 +11,7 @@ body {
 
 .cursed {
     font-family: "Papyrus", fantasy;
-    min-height: 70vh;
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     color: white;
@@ -29,6 +29,16 @@ body {
     flex-direction: column;
     color: white;
 
+}
+
+.shortcuts {
+    font-family: "Comic Sans MS", "Comic Sans",;
+}
+
+.img {
+    width: 250px;
+    height: 150px;
+    margin-right: 50px;
 }
 
 footer {

@@ -1,0 +1,45 @@
+body {
+    background-color: #ccaa88;
+    cursor: url('cursors/mizunormal.cur'), auto;
+
+}
+
+.headertext {
+    font-family: 'Courier New', Courier, monospace;
+    color: #dd4444
+}
+
+.cursed {
+    font-family: "Papyrus", fantasy;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+.cursedheaders {
+    font-family: "Papyrus", fantasy;
+    color: white;
+}
+
+.sections {
+    font-family: 'Courier New', Courier, monospace;
+    color: #dd4444;
+
+}
+
+.shortcuts {
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+a:link {
+    color: #3366cc;
+}
+
+a:visited {
+    color: white;
+}
+
+a:hover {
+    cursor: url('cursors/enahelp.cur'), auto;
+}
